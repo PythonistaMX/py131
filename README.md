@@ -1,10 +1,10 @@
-# Acceso a Datos con Python (Py141)
+# Acceso a Datos con Python (Py131)
 
 [Python](https://www.python.org/) [Codespaces](https://github.com/features/codespaces) [License](LICENSE)
 
 > Estado: 🛠️ En construcción | Nivel: Intermedio
 
-Este repositorio contiene el material oficial del curso Py141, enfocado en el **acceso a datos** con *Python*: formatos de intercambio, bases de datos y red. Es la continuación de [Py121](https://github.com/PythonistaMX/py121) y se relaciona con [Py131](https://github.com/PythonistaMX/py131).
+Este repositorio contiene el material oficial del curso Py131, enfocado en el **acceso a datos** con *Python*: formatos de intercambio, bases de datos y red. Es la continuación de [Py121](https://github.com/PythonistaMX/py121) y se relaciona con [Py141](https://github.com/PythonistaMX/py141).
 
 ## 🗺️ Ruta de Aprendizaje
 
@@ -15,8 +15,8 @@ Este curso forma parte de la serie **Fundamentos de Python (py1xx)**:
 | **py101** | Introducción a Python 3 | Prerrequisito |
 | **py111** | POO con Python 3 | Prerrequisito |
 | **py121** | Biblioteca estándar de Python | Prerrequisito |
-| **py131** | Estructuras de Datos y Algoritmia | Prerrequisito recomendado |
-| **py141** | Acceso a Datos con Python | ✅ **Este curso** |
+| **py131** | Acceso a Datos con Python | ✅ **Este curso** |
+| **py141** | Estructuras de Datos y Algoritmia | Prerrequisito recomendado |
 
 ## 🚀 Acerca del Curso
 
@@ -54,8 +54,8 @@ Si prefieres trabajar en tu máquina:
 
 1.  **Clonar el repositorio**
     ```bash
-    git clone https://github.com/PythonistaMX/py141.git
-    cd py141
+    git clone https://github.com/PythonistaMX/py131.git
+    cd py131
     ```
 
 2.  **Crear entorno virtual con *Python* 3.15 (Recomendado)**
